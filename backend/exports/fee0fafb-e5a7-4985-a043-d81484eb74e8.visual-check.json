@@ -1,0 +1,25 @@
+{
+  "renderer": "SVG rasterized by headless Edge, encoded by FFmpeg",
+  "sampledCharacterCenters": [
+    {
+      "time": 0,
+      "centerX": 119
+    },
+    {
+      "time": 2.5,
+      "centerX": 625
+    },
+    {
+      "time": 4.95,
+      "centerX": 1122
+    }
+  ],
+  "eyeWhitePixels": {
+    "openFrame": 385,
+    "blinkFrame": 0
+  },
+  "timesSeconds": {
+    "open": 1.5,
+    "blink": 1.875
+  }
+}
